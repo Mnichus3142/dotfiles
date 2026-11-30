@@ -12,9 +12,16 @@ x-scheme-handler/mid=userapp-Thunderbird-JHX4T3.desktop
 message/rfc822=userapp-Thunderbird-JHX4T3.desktop
 x-scheme-handler/net.thunderbird=userapp-Thunderbird-JL8BU3.desktop
 x-scheme-handler/nymvpn=nym-vpn-app-handler.desktop
+x-scheme-handler/antigravity=antigravity.desktop
+application/xhtml+xml=org.ladybird.Ladybird.desktop
 
 [Added Associations]
 x-scheme-handler/mailto=userapp-Thunderbird-JHX4T3.desktop;
 x-scheme-handler/mid=userapp-Thunderbird-JHX4T3.desktop;
 message/rfc822=userapp-Thunderbird-JHX4T3.desktop;
 x-scheme-handler/net.thunderbird=userapp-Thunderbird-JL8BU3.desktop;
+x-scheme-handler/antigravity=antigravity.desktop;
+x-scheme-handler/http=org.ladybird.Ladybird.desktop;
+x-scheme-handler/https=org.ladybird.Ladybird.desktop;
+text/html=org.ladybird.Ladybird.desktop;
+application/xhtml+xml=org.ladybird.Ladybird.desktop;

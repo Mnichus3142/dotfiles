@@ -26,6 +26,9 @@ if status is-interactive
     abbr gbd 'git branch -d'
     abbr gco 'git checkout'
     abbr gsh 'git show'
+    abbr gsc 'git switch -c'
+
+    abbr f 'fuck'
 
     abbr l 'ls'
     abbr ll 'ls -l'
